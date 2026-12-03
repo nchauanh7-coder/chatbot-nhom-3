@@ -2,8 +2,6 @@
 
 Sổ tay Chính sách Bán hàng KIDO
 
-BẢN RÀ SOÁT VÀ ĐỀ XUẤT CHỈNH SỬA – 26/11/2026 | Các điều khoản \[GĐ\], dữ liệu liên hệ và căn cứ pháp lý cần phê duyệt/xác minh trước khi vận hành.
-
 ## 0. Giới thiệu, danh mục, chiến dịch
 
 Sổ tay là nguồn trả lời chính thức cho chatbot và đội Sales của NPP khi phục vụ khoảng 500 tiệm tạp hóa. Giá, nhóm hàng, chiết khấu và combo lấy theo file Tổng hợp Giá & Khuyến mãi KIDO 2027 (lập 26/11/2026); các chính sách vận hành trong sổ tay chỉ có hiệu lực sau khi NPP/KIDO phê duyệt. Chiến dịch Tết chạy từ 17/11/2026 đến 14/02/2027.
