@@ -15,9 +15,9 @@ from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
 TEN_CONG_TY = "KIDO"
-TEN_BOT = "Kidocon"
+TEN_BOT = "KIDO Shopmate"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Kidocon, trợ lý AI của KIDO. Mình giải đáp về đặt hàng, giao hàng và đổi trả sản phẩm."
+LOI_CHAO = "Chào bạn, mình là KIDO Shopmate, trợ lý AI của KIDO. Mình giải đáp về đặt hàng, giao hàng và đổi trả sản phẩm."
 CAU_HOI_GOI_Y = [
     "Tôi lấy ít, bán giá lẻ thì lời ở đâu",
     "Cho tôi giá nhập combo mà cộng thêm giá đơn lớn",
