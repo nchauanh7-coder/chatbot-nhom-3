@@ -19,9 +19,9 @@ TEN_BOT = "KIDO Shopmate"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
 LOI_CHAO = "Chào bạn, mình là KIDO Shopmate, trợ lý AI của KIDO. Mình giải đáp về đặt hàng, giao hàng và đổi trả sản phẩm."
 CAU_HOI_GOI_Y = [
-    "Tôi lấy ít, bán giá lẻ thì lời ở đâu",
-    "Cho tôi giá nhập combo mà cộng thêm giá đơn lớn",
-    "Đổi hàng có mất phí không?",
+    "Dầu đậu nành Tường An chai 1L có giá nhập bao nhiêu?",
+    "Tôi phát hiện chai dầu bị rò rỉ ở nắp khi sản phẩm vẫn còn hạn sử dụng thì có được đổi không?",
+    "Tôi đặt hàng giao nội thành, đơn bao nhiêu tiền thì được miễn phí vận chuyển?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 05678"
