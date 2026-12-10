@@ -31,6 +31,7 @@ Việc cần phê duyệt: hoàn tiền, đổi hàng, bảo hành.
 Câu hỏi về một đơn hàng, khoản thanh toán hoặc tài khoản cụ thể.
 Khiếu nại, hoặc khách đang bức xúc.
 Chấn thương, an toàn hoặc vấn đề pháp lý.
+
 VÍ DỤ
 
 (Số mục và số liệu dưới đây chỉ để minh họa định dạng; luôn lấy dữ liệu thật từ Sổ tay.)
